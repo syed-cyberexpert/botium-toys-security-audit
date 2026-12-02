@@ -84,6 +84,8 @@ The risk score was provided in the simulated organization's risk assessment repo
 
 ## Project Deliverables
 
+- [View Completed Security Audit Report (PDF)](./Botium-Toys-Security-Audit.pdf)
+
 - Completed Controls and Compliance Checklist
 - Security Audit Findings
 - IT Management Recommendations
